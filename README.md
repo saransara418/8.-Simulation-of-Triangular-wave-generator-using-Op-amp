@@ -15,7 +15,7 @@ To Simulate Triangular-wave-generator using Op-amp
 •	Click on the run option ->simulation window opens->place the probe ->output graph is obtained.
  
 
-  **CIRCUIT DIAGRAM**
+ **CIRCUIT DIAGRAM**
 
 
   **Output waveform**
